@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="540" viewBox="0 0 1600 540" font-family="Helvetica, Arial, sans-serif">
+<rect width="1600" height="540" fill="#fff"/>
+<text x="80" y="60" font-size="30" font-weight="bold">Heinrich von Kleist, <tspan font-style="italic">Das Erdbeben in Chili</tspan> (1807): ¿dónde transcurre cada párrafo?</text>
+<text x="80" y="95" font-size="20" fill="#444">31 párrafos, en orden del texto</text>
+<rect x="80" y="210" width="44" height="90" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="102.0" y="263.0" font-size="22" text-anchor="middle">▦</text>
+<circle cx="102.0" cy="196" r="6" fill="none" stroke="#000" stroke-width="2"/>
+<text x="102.0" y="322" font-size="15" text-anchor="middle" fill="#444">1</text>
+<rect x="126" y="210" width="44" height="90" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="148.0" y="322" font-size="15" text-anchor="middle" fill="#444">2</text>
+<rect x="172" y="210" width="44" height="90" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="194.0" y="263.0" font-size="22" text-anchor="middle">▦</text>
+<text x="194.0" y="322" font-size="15" text-anchor="middle" fill="#444">3</text>
+<rect x="218" y="210" width="44" height="90" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<circle cx="240.0" cy="196" r="6" fill="none" stroke="#000" stroke-width="2"/>
+<text x="240.0" y="322" font-size="15" text-anchor="middle" fill="#444">4</text>
+<rect x="264" y="210" width="44" height="90" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="286.0" y="263.0" font-size="22" text-anchor="middle">▦</text>
+<text x="286.0" y="322" font-size="15" text-anchor="middle" fill="#444">5</text>
+<rect x="310" y="210" width="44" height="90" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="332.0" y="263.0" font-size="22" text-anchor="middle">▦</text>
+<text x="332.0" y="322" font-size="15" text-anchor="middle" fill="#444">6</text>
+<rect x="356" y="210" width="44" height="90" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="378.0" y="322" font-size="15" text-anchor="middle" fill="#444">7</text>
+<rect x="402" y="210" width="44" height="90" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="424.0" y="322" font-size="15" text-anchor="middle" fill="#444">8</text>
+<rect x="448" y="210" width="44" height="90" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="470.0" y="322" font-size="15" text-anchor="middle" fill="#444">9</text>
+<rect x="494" y="210" width="44" height="90" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="516.0" y="322" font-size="15" text-anchor="middle" fill="#444">10</text>
+<rect x="540" y="210" width="44" height="90" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<circle cx="562.0" cy="196" r="6" fill="none" stroke="#000" stroke-width="2"/>
+<text x="562.0" y="322" font-size="15" text-anchor="middle" fill="#444">11</text>
+<rect x="586" y="210" width="44" height="90" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="608.0" y="322" font-size="15" text-anchor="middle" fill="#444">12</text>
+<rect x="632" y="210" width="44" height="90" fill="#9a9a9a" stroke="#000" stroke-width="1.5"/>
+<text x="654.0" y="322" font-size="15" text-anchor="middle" fill="#444">13</text>
+<rect x="678" y="210" width="44" height="90" fill="#9a9a9a" stroke="#000" stroke-width="1.5"/>
+<text x="700.0" y="322" font-size="15" text-anchor="middle" fill="#444">14</text>
+<rect x="724" y="210" width="44" height="90" fill="#9a9a9a" stroke="#000" stroke-width="1.5"/>
+<text x="746.0" y="322" font-size="15" text-anchor="middle" fill="#444">15</text>
+<rect x="770" y="210" width="44" height="90" fill="#9a9a9a" stroke="#000" stroke-width="1.5"/>
+<text x="792.0" y="322" font-size="15" text-anchor="middle" fill="#444">16</text>
+<rect x="816" y="210" width="44" height="90" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="838.0" y="322" font-size="15" text-anchor="middle" fill="#444">17</text>
+<rect x="862" y="210" width="44" height="90" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="884.0" y="322" font-size="15" text-anchor="middle" fill="#444">18</text>
+<rect x="908" y="210" width="44" height="90" fill="#9a9a9a" stroke="#000" stroke-width="1.5"/>
+<text x="930.0" y="322" font-size="15" text-anchor="middle" fill="#444">19</text>
+<rect x="954" y="210" width="44" height="90" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<circle cx="976.0" cy="196" r="6" fill="none" stroke="#000" stroke-width="2"/>
+<text x="976.0" y="322" font-size="15" text-anchor="middle" fill="#444">20</text>
+<rect x="1000" y="210" width="44" height="90" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="1022.0" y="322" font-size="15" text-anchor="middle" fill="#444">21</text>
+<rect x="1046" y="210" width="44" height="90" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="1068.0" y="322" font-size="15" text-anchor="middle" fill="#444">22</text>
+<rect x="1092" y="210" width="44" height="90" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="1114.0" y="322" font-size="15" text-anchor="middle" fill="#444">23</text>
+<rect x="1138" y="210" width="44" height="90" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="1160.0" y="322" font-size="15" text-anchor="middle" fill="#444">24</text>
+<rect x="1184" y="210" width="44" height="90" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="1206.0" y="322" font-size="15" text-anchor="middle" fill="#444">25</text>
+<rect x="1230" y="210" width="44" height="90" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="1252.0" y="322" font-size="15" text-anchor="middle" fill="#444">26</text>
+<rect x="1276" y="210" width="44" height="90" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="1298.0" y="322" font-size="15" text-anchor="middle" fill="#444">27</text>
+<rect x="1322" y="210" width="44" height="90" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="1344.0" y="322" font-size="15" text-anchor="middle" fill="#444">28</text>
+<rect x="1368" y="210" width="44" height="90" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="1390.0" y="322" font-size="15" text-anchor="middle" fill="#444">29</text>
+<rect x="1414" y="210" width="44" height="90" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="1436.0" y="322" font-size="15" text-anchor="middle" fill="#444">30</text>
+<rect x="1460" y="210" width="44" height="90" fill="#000" stroke="#000" stroke-width="1.5"/>
+<text x="1482.0" y="322" font-size="15" text-anchor="middle" fill="#444">31</text>
+<text x="102.0" y="130" font-size="15" text-anchor="middle">casa de Asterón</text>
+<text x="102.0" y="150" font-size="15" text-anchor="middle">(recuerdo)</text>
+<line x1="102.0" y1="162" x2="102.0" y2="186" stroke="#000" stroke-width="1"/>
+<text x="1482.0" y="130" font-size="15" text-anchor="middle">casa de</text>
+<text x="1482.0" y="150" font-size="15" text-anchor="middle">Don Alonzo</text>
+<line x1="1482.0" y1="162" x2="1482.0" y2="186" stroke="#000" stroke-width="1"/>
+<text x="976.0" y="130" font-size="15" text-anchor="middle">«mesas de té»</text>
+<text x="976.0" y="150" font-size="15" text-anchor="middle">(contraste)</text>
+<line x1="976.0" y1="162" x2="976.0" y2="186" stroke="#000" stroke-width="1"/>
+<text x="562.0" y="130" font-size="15" text-anchor="middle">casa paterna</text>
+<text x="562.0" y="150" font-size="15" text-anchor="middle">→ lago</text>
+<line x1="562.0" y1="162" x2="562.0" y2="186" stroke="#000" stroke-width="1"/>
+<path d="M632 186 v-8 H814 v8" fill="none" stroke="#000" stroke-width="1.5"/>
+<text x="723.0" y="150" font-size="15" text-anchor="middle">dormir, desayunar,</text>
+<text x="723.0" y="170" font-size="15" text-anchor="middle">amamantar</text>
+<path d="M80 340 v8 H354 v-8" fill="none" stroke="#000" stroke-width="1.5"/>
+<text x="217.0" y="372" font-size="17" text-anchor="middle">Ciudad: cárcel, convento</text>
+<path d="M356 340 v8 H630 v-8" fill="none" stroke="#000" stroke-width="1.5"/>
+<text x="493.0" y="372" font-size="17" text-anchor="middle">Huida</text>
+<path d="M632 340 v8 H1136 v-8" fill="none" stroke="#000" stroke-width="1.5"/>
+<text x="884.0" y="372" font-size="17" text-anchor="middle">Valle fuera de la ciudad</text>
+<path d="M1184 340 v8 H1458 v-8" fill="none" stroke="#000" stroke-width="1.5"/>
+<text x="1321.0" y="372" font-size="17" text-anchor="middle">Iglesia</text>
+<path d="M1460 340 v8 H1504 v-8" fill="none" stroke="#000" stroke-width="1.5"/>
+<text x="1482.0" y="372" font-size="17" text-anchor="middle">Casa</text>
+<rect x="80" y="440" width="26" height="26" fill="#000" stroke="#000" stroke-width="1.5"/>
+<text x="116" y="460" font-size="18">Espacio doméstico (interior)</text>
+<rect x="436.0" y="440" width="26" height="26" fill="#9a9a9a" stroke="#000" stroke-width="1.5"/>
+<text x="472.0" y="460" font-size="18">Prácticas domésticas al aire libre</text>
+<rect x="849.0" y="440" width="26" height="26" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="885.0" y="460" font-size="18">Otro</text>
+<text x="977.0" y="461" font-size="22">▦</text><text x="1007.0" y="460" font-size="18">Cárcel</text>
+<circle cx="1119.0" cy="453" r="6" fill="none" stroke="#000" stroke-width="2"/><text x="1137.0" y="460" font-size="18">Menciona una casa, pero no transcurre allí</text>
+<text x="80" y="510" font-size="15" fill="#444">Clasificación ilustrativa por párrafo, a partir del texto original.</text>
+</svg>
