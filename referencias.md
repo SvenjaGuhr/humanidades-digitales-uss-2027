@@ -41,8 +41,32 @@
 ### 4 Comunicar
 
 - DH Course Registry, CLARIN ERIC & DARIAH-EU. https://dhcr.clarin-dariah.eu (consultado en diciembre de 2026).
-- Wissik, T., Edmond, J., Fischer, F., de Jong, F., Scagliola, S., et al. (2020). *Teaching Digital Humanities Around the World: An Infrastructural Approach to a Community-Driven DH Course Registry*. HAL-02500871.
+- CLARIN ERIC & DARIAH-EU. *Digital Humanities Course Registry*. https://dhcr.clarin-dariah.eu (consultado en diciembre de 2026; captura del mapa: DD.12.2026).
+- Wissik, T., Wessels, L. & Fischer, F. (2022). The DH Course Registry: A Piece of the Puzzle in CLARIN's Technical and Knowledge Infrastructure. En D. Fišer & A. Witt (eds.), *CLARIN: The Infrastructure for Language Resources* (Digital Linguistics 1, pp. 389–408). De Gruyter. https://doi.org/10.1515/9783110767377-015
+- Wissik, T., Edmond, J., Fischer, F., de Jong, F., Scagliola, S., Scharnhorst, A., Schmeer, H., Scholger, W. & Wessels, L. (2020). *Teaching Digital Humanities Around the World: An Infrastructural Approach to a Community-Driven DH Course Registry*. HAL: hal-02500871. https://hal.science/hal-02500871v1
 
 ## Charla 2 · El pluralismo teórico en las humanidades numéricas
 
-*(por completar)*
+- Bentz, M., von der Fecht, J., Karch, A. A., Köppe, T., Luiking, A., Schwartze, I., & Sedo, J. (2024). Was fragt man sich, wenn es spannend ist? Eine Annotationsstudie zur Fragenstruktur spannender Narrationen. PhiN. Philologie im Netz, 97, 1–22.
+- Cuneo, C. (1913). Original illustrations from the September 1913 edition of The Strand Magazine, accompanying the short story "How It Happened" by Arthur Conan Doyle.
+- Doyle, A. C. (1913). "How It Happened." The Strand Magazine, September 1913.
+- Gerrig, R. J. (1989). Suspense in the Absence of Uncertainty. Journal of Memory and Language, 28(6), 633–648.
+- Gius, E., Meister, J. C., Meister, M., von Detten, I., Petris, M., & Messner, S. (2026). CATMA (Version 7.3.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.1470118 and https://catma.de.
+- Gius, E., Sökefeld, C., Dümpelmann, L., Kaufmann, L., Schreiber, A., Guhr, S., Wiedmer, N., & Jannidis, F. (2021). Guidelines for Detection of Scenes (Version 1.0). Zenodo. https://doi.org/10.5281/zenodo.4457177
+- Gius, E., & Vauth, M. (2022). Towards an Event Based Plot Model. A Computational Narratology Approach. Journal of Computational Literary Studies, 1(1). https://doi.org/10.48694/jcls.110
+- Guhr, S. (forthcoming). Raise Your Voice – Character Sound in German-language Fiction. J.B. Metzler Book Series "Digitale Literaturwissenschaft", Springer Nature.
+- Guhr, S., & Bamman, D. (in preparation). "Different Genres, Different Suspense: Genre-specific Clustering of Suspense-Evoking Elements in Short Fiction."
+- Guhr, S., & Bamman, D. (in preparation). "Keeping Us in Suspense: Testing Theory Pluralism Against LLMs' Intrinsic Concepts."
+- Guhr, S., Mao, H., & Lin, F. (2025). Rethinking Scene Segmentation. Advancing Automated Detection of Scene Changes in Literary Texts. In Proceedings of the 9th Joint SIGHUM Workshop on Computational Linguistics for Cultural Heritage, Social Sciences, Humanities and Literature (LaTeCH-CLfL 2025), Albuquerque, New Mexico. Association for Computational Linguistics. https://aclanthology.org/2025.latechclfl-1.8
+- Guhr, S., Monaco, J., Sherman, A., Warner, M., & Algee-Hewitt, M. (2025). "Making BERT Feel at Home. Modelling Domestic Space in 19th-Century British and Irish Fiction." Journal of Computational Literary Studies, 4(1). https://doi.org/10.48694/jcls.4164
+- Iwata, Y. (2009). Creating Suspense and Surprise in Short Literary Fiction: A Stylistic and Narratological Approach [PhD thesis]. University of Birmingham.
+- Köppe, T., & Onea, E. (2020–2024). The Erotetic and the Aesthetic: How Linguistic Features of Literary Texts Determine Literary Suspense. FWF I 4858-G / DFG project no. 441917136.
+- Lahn, S., & Meister, J. C. (2013). Einführung in die Erzähltextanalyse. Stuttgart: J.B. Metzler. https://doi.org/10.1007/978-3-476-00920-3
+- Martínez, M., & Scheffel, M. (2016). Einführung in die Erzähltheorie. München: C.H. Beck. 
+- Nomikos, M. S., Opton, E. M., Jr., Averill, J. R., & Lazarus, R. S. (1968). Surprise versus Suspense in the Production of Stress Reaction. Journal of Personality and Social Psychology, 8(2, Pt. 1), 204–208. https://doi.org/10.1037/h0025274
+- Prince, G. (2010). A Grammar of Stories: An Introduction. Mouton.
+- Ryan, M.-L. (1986). Embedded Narratives and Tellability. Style, 20(3), 319–340.
+- Ryan, M.-L. (1991). Possible Worlds, Artificial Intelligence, and Narrative Theory. Bloomington: Indiana University Press.
+- Schmid, W. (2008). Elemente der Narratologie (2nd ed.). Berlin: de Gruyter.
+- Smuts, A. (2008). The Desire-Frustration Theory of Suspense. The Journal of Aesthetics and Art Criticism, 66(3), 281–290. https://doi.org/10.1111/j.1540-6245.2008.00309.x
+- Zehe, A., Konle, L., Dümpelmann, L., Gius, E., Guhr, S., Hotho, A., Jannidis, F., Kaufmann, L., Krug, M., Puppe, F., Reiter, N., & Schreiber, A. (Eds.). (2021). Proceedings of the Shared Task on Scene Segmentation (STSS 2021), co-located with KONVENS 2021. CEUR Workshop Proceedings, Vol. 3001.
