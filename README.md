@@ -1,4 +1,5 @@
-# Humanidades digitales · Universidad San Sebastián 2027
+# Humanidades digitales 
+## Charlas, Universidad San Sebastián 2027
 
 Materiales de las dos charlas de **Dr. Svenja Guhr** (School of Information, UC Berkeley) en la *Semana de Innovación en Humanidades* de la Universidad San Sebastián, Santiago de Chile, enero de 2027.
 
