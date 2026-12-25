@@ -64,7 +64,7 @@
 - Lahn, S., & Meister, J. C. (2013). Einführung in die Erzähltextanalyse. Stuttgart: J.B. Metzler. https://doi.org/10.1007/978-3-476-00920-3
 - Martínez, M., & Scheffel, M. (2016). Einführung in die Erzähltheorie. München: C.H. Beck. 
 - Nomikos, M. S., Opton, E. M., Jr., Averill, J. R., & Lazarus, R. S. (1968). Surprise versus Suspense in the Production of Stress Reaction. Journal of Personality and Social Psychology, 8(2, Pt. 1), 204–208. https://doi.org/10.1037/h0025274
-- Prince, G. (2010). A Grammar of Stories: An Introduction. Mouton.
+- Prince, G. (1973). A Grammar of Stories: An Introduction. Mouton.
 - Ryan, M.-L. (1986). Embedded Narratives and Tellability. Style, 20(3), 319–340.
 - Ryan, M.-L. (1991). Possible Worlds, Artificial Intelligence, and Narrative Theory. Bloomington: Indiana University Press.
 - Schmid, W. (2008). Elemente der Narratologie (2nd ed.). Berlin: de Gruyter.
